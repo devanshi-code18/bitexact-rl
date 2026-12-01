@@ -26,6 +26,12 @@ rewards don't separate at this scale (mean train reward 0.764 to 0.778 over the 
 
 the 200-step run above is on vllm main: its trainer sidesteps the dtype split by handing its bf16 logits to vllm's own kernel. #70920 (open) sums over fp32 logits on every path under the flag, so a trainer can end in a plain batch-invariant `log_softmax(logits.float())`: 1,887,452/1,887,452 tokens equal at 100/100 steps on the pr branch, vs 4.529% off at 30/30 steps on main. sampled tokens don't change (64/64 sequences), 808 returned logprobs move, and the trainer matches 14,609/14,609 with vllm's kernel or with batch-invariant `log_softmax`.
 
+## related
+
+- thinking machines, [defeating nondeterminism in llm inference](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/): the batch-invariant approach and the first true on-policy rl result.
+- inferact, [zero-mismatch-rl](https://github.com/Inferact/zero-mismatch-rl): recipes for bitwise rollout == training at scale (deepseek-v4-flash and others, megatron + verl).
+- this repo is the small version: one gpu, a plain pytorch trainer, every number reproducible from `logs/`, plus the vllm fix (#70920) that lets a stock batch-invariant `log_softmax` match.
+
 ## reproduce
 
 1x h100 80gb hbm3, vllm main 97dfd07879 (precompiled), torch 2.14.0+cu130, engine and trainer in one process.
