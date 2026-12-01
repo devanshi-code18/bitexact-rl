@@ -1,0 +1,6 @@
+rows 387
+vllm kernel, fp32 input (processed path / #68569)          vs vLLM raw:   33 rows differ | vs fp32 kernel:    0
+vLLM BI log_softmax(logits.float())                        vs vLLM raw:   33 rows differ | vs fp32 kernel:    0
+torch.log_softmax(logits.float()) (cuDNN/ATen)             vs vLLM raw:   96 rows differ | vs fp32 kernel:   95
+TM batch_invariant_ops log_softmax(logits.float())         vs vLLM raw:   33 rows differ | vs fp32 kernel:    0
+TM mode -F.cross_entropy(logits.float()) (torchtitan)      vs vLLM raw:   33 rows differ | vs fp32 kernel:    0

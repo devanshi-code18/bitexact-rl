@@ -1,0 +1,2 @@
+grpo_fix_logprob_bi.jsonl: 100 steps, 1887452 tokens, 0 off (0.000%), steps with max|dlogprob|=0: 100/100, max|dlogprob| 0.0
+grpo_main_logprob_bi.jsonl: 30 steps, 657567 tokens, 29780 off (4.529%), steps with max|dlogprob|=0: 0/30, max|dlogprob| 4.76837158203125e-07

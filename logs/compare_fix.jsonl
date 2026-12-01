@@ -1,0 +1,4 @@
+{"tree": "fix", "naive": "logprob_bi", "tokens": 14609, "bitwise_equal_tokens": 14609, "bitwise_equal_seqs": "64/64", "max_abs_diff": 0.0, "mean_abs_diff": 0.0}
+{"tree": "fix", "naive": "logprob_fp32", "tokens": 14609, "bitwise_equal_tokens": 14609, "bitwise_equal_seqs": "64/64", "max_abs_diff": 0.0, "mean_abs_diff": 0.0}
+{"tree": "fix", "naive": "none", "tokens": 14609, "bitwise_equal_tokens": 14609, "bitwise_equal_seqs": "64/64", "max_abs_diff": 0.0, "mean_abs_diff": 0.0}
+{"tree": "fix", "naive": "logprob", "tokens": 14609, "bitwise_equal_tokens": 11048, "bitwise_equal_seqs": "0/64", "max_abs_diff": 1.6689300537109375e-06, "mean_abs_diff": 4.925684748968706e-08}

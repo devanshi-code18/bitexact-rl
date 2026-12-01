@@ -1,0 +1,11 @@
+{"naive": "none", "tokens": 14609, "bitwise_equal_tokens": 14609, "bitwise_equal_seqs": "64/64", "max_abs_diff": 0.0, "mean_abs_diff": 0.0}
+{"naive": "logprob_fp32", "tokens": 14609, "bitwise_equal_tokens": 13801, "bitwise_equal_seqs": "0/64", "max_abs_diff": 4.76837158203125e-07, "mean_abs_diff": 6.428519050416526e-09}
+{"naive": "logprob_bi", "tokens": 14609, "bitwise_equal_tokens": 13801, "bitwise_equal_seqs": "0/64", "max_abs_diff": 4.76837158203125e-07, "mean_abs_diff": 6.428519050416526e-09}
+{"naive": "logprob", "tokens": 14609, "bitwise_equal_tokens": 10980, "bitwise_equal_seqs": "0/64", "max_abs_diff": 1.6689300537109375e-06, "mean_abs_diff": 4.992621782662354e-08}
+{"naive": "rmsnorm", "tokens": 14609, "bitwise_equal_tokens": 7566, "bitwise_equal_seqs": "0/64", "max_abs_diff": 0.7108316421508789, "mean_abs_diff": 0.008496602065861225}
+{"naive": "rope", "tokens": 14609, "bitwise_equal_tokens": 7833, "bitwise_equal_seqs": "0/64", "max_abs_diff": 0.4933342933654785, "mean_abs_diff": 0.0076951985247433186}
+{"naive": "attn", "tokens": 14609, "bitwise_equal_tokens": 7857, "bitwise_equal_seqs": "0/64", "max_abs_diff": 0.4990267753601074, "mean_abs_diff": 0.007913541980087757}
+{"naive": "silu", "tokens": 14609, "bitwise_equal_tokens": 14609, "bitwise_equal_seqs": "64/64", "max_abs_diff": 0.0, "mean_abs_diff": 0.0}
+{"naive": "qkv_unfused", "tokens": 14609, "bitwise_equal_tokens": 14609, "bitwise_equal_seqs": "64/64", "max_abs_diff": 0.0, "mean_abs_diff": 0.0}
+{"naive": "linear", "tokens": 14609, "bitwise_equal_tokens": 14609, "bitwise_equal_seqs": "64/64", "max_abs_diff": 0.0, "mean_abs_diff": 0.0}
+{"naive": "lm_head", "tokens": 14609, "bitwise_equal_tokens": 14609, "bitwise_equal_seqs": "64/64", "max_abs_diff": 0.0, "mean_abs_diff": 0.0}

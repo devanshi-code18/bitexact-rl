@@ -1,0 +1,5 @@
+{"tree": "base", "logprobs_mode": "processed_logprobs", "sampled_vs_prompt_logprob_bits_differ": "0/768"}
+{"tree": "pr68569", "logprobs_mode": "processed_logprobs", "sampled_vs_prompt_logprob_bits_differ": "226/768"}
+{"tree": "fix", "logprobs_mode": "processed_logprobs", "sampled_vs_prompt_logprob_bits_differ": "0/768"}
+{"tree": "both", "logprobs_mode": "processed_logprobs", "sampled_vs_prompt_logprob_bits_differ": "0/768"}
+{"tree": "fix", "logprobs_mode": "raw_logprobs", "sampled_vs_prompt_logprob_bits_differ": "0/768"}
