@@ -1,0 +1,6 @@
+default_lag0_unclipped_s0: tokens 8,250,711, mean |log w| 0.0082 nats, |log w| > 0.1 on 2.87% of tokens; per-response mean w: p1 0.9929, p99 1.0085, min 0.9728, max 1.0661 (38,400 responses)
+default_lag0_unclipped_s1: tokens 9,316,729, mean |log w| 0.0098 nats, |log w| > 0.1 on 3.48% of tokens; per-response mean w: p1 0.9933, p99 1.0078, min 0.9809, max 1.0440 (38,400 responses)
+default_lag1_unclipped_s0: corr(kernel term, lag term) -0.415 over 7,545,527 tokens
+default_lag1_unclipped_s1: corr(kernel term, lag term) -0.401 over 7,976,492 tokens
+default_lag4_unclipped_s0_lr5e-7: corr(kernel term, lag term) -0.405 over 7,540,536 tokens
+default_lag4_unclipped_s0: corr(kernel term, lag term) -0.074 over 10,355,115 tokens

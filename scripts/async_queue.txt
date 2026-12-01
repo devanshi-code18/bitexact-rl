@@ -1,0 +1,30 @@
+MODE=exact LAG=4 IS=unclipped SEED=0
+MODE=default LAG=4 IS=unclipped SEED=0
+MODE=exact LAG=0 IS=unclipped SEED=0
+MODE=default LAG=0 IS=unclipped SEED=0
+MODE=exact LAG=1 IS=unclipped SEED=0
+MODE=default LAG=1 IS=unclipped SEED=0
+MODE=exact LAG=4 IS=unclipped SEED=0 LR=5e-7 TAG=_lr5e-7
+MODE=default LAG=4 IS=unclipped SEED=0 LR=5e-7 TAG=_lr5e-7
+MODE=exact LAG=4 IS=clipped SEED=0
+MODE=default LAG=4 IS=clipped SEED=0
+MODE=exact LAG=4 IS=unclipped SEED=1
+MODE=default LAG=4 IS=unclipped SEED=1
+MODE=exact LAG=0 IS=unclipped SEED=1
+MODE=default LAG=0 IS=unclipped SEED=1
+MODE=exact LAG=0 IS=unclipped SEED=0 LR=1e-5 TAG=_lr1e-5
+MODE=default LAG=0 IS=unclipped SEED=0 LR=1e-5 TAG=_lr1e-5
+MODE=exact LAG=1 IS=unclipped SEED=1
+MODE=default LAG=1 IS=unclipped SEED=1
+MODE=exact LAG=0 IS=unclipped SEED=0 LR=5e-6 TAG=_lr5e-6
+MODE=default LAG=0 IS=unclipped SEED=0 LR=5e-6 TAG=_lr5e-6
+MODE=exact LAG=0 IS=unclipped SEED=1 LR=5e-6 TAG=_lr5e-6
+MODE=default LAG=0 IS=unclipped SEED=1 LR=5e-6 TAG=_lr5e-6
+MODE=exact LAG=0 IS=unclipped SEED=2 LR=5e-6 TAG=_lr5e-6
+MODE=default LAG=0 IS=unclipped SEED=2 LR=5e-6 TAG=_lr5e-6
+MODE=exact LAG=0 IS=unclipped SEED=3 LR=5e-6 TAG=_lr5e-6
+MODE=default LAG=0 IS=unclipped SEED=3 LR=5e-6 TAG=_lr5e-6
+MODE=default LAG=0 IS=unclipped SEED=0 DECOMP=2 STEPS=30 EVAL_EVERY=0 TAG=_decomp2
+MODE=default LAG=0 IS=clipped SEED=0
+MODE=exact LAG=4 IS=unclipped SEED=1 LR=5e-7 TAG=_lr5e-7
+MODE=default LAG=4 IS=unclipped SEED=1 LR=5e-7 TAG=_lr5e-7
