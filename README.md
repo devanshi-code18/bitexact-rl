@@ -28,7 +28,7 @@ the 200-step run above is on vllm main: its trainer sidesteps the dtype split by
 
 ## related
 
-- thinking machines, [defeating nondeterminism in llm inference](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/): the batch-invariant approach and the first true on-policy rl result.
+- thinking machines, [defeating nondeterminism in llm inference](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/): the batch-invariant approach and a true on-policy rl run (sampler-trainer kl = 0).
 - inferact, [zero-mismatch-rl](https://github.com/Inferact/zero-mismatch-rl): recipes for bitwise rollout == training at scale (deepseek-v4-flash and others, megatron + verl).
 - this repo is the small version: one gpu, a plain pytorch trainer, every number reproducible from `logs/`, plus the vllm fix (#70920) that lets a stock batch-invariant `log_softmax` match.
 
